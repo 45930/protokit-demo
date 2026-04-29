@@ -1,0 +1,7 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root { color-scheme: dark; }
+html, body { background: #0b0b0d; color: #e8e8ec; }
+code, pre, .mono { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; }

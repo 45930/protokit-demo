@@ -1,0 +1,19 @@
+{
+  "admin": {
+    "label": "admin",
+    "sk": "EKDvqK5YM9ePTd43ZPytGAcdK3mQg5b3r1Dn2CFbNbJt9ztPXXiV",
+    "pk": "B62qjDfRXny88AAkgYYbFpwkYyLLYJMp9Pnv1fpUEnAUeKozh3CqZV6"
+  },
+  "approvers": [
+    {
+      "label": "alice",
+      "sk": "EKEzxweRR7FvNH8BuPHjDpFRstRiy56m699mKJhYaZ5mqviDV1w5",
+      "pk": "B62qku9HHF8hvGqrkVmzDnB5AvUdP4GP6VUNipC4Yw4KWe1g2nRGLfG"
+    },
+    {
+      "label": "bob",
+      "sk": "EKFcwavY8hnsHETsUtr2A86GJLp1G8EEHwc3qQbRXgr7WkJbqdwK",
+      "pk": "B62qmCr5jvZw8SeGwZ6sJ1dzPuWQKa2pqhPBYRKQVyGiwrXfrRJnAmR"
+    }
+  ]
+}

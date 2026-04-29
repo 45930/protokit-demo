@@ -1,0 +1,12 @@
+node_modules
+.next
+.git
+.cache
+test-results
+playwright-report
+playwright/.cache
+tests
+!tests/fixtures/keys.json
+.env
+.env.local
+*.tsbuildinfo
